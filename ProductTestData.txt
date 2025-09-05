@@ -1,0 +1,3 @@
+000001, Twix, Candy, 1.99
+000002, Wine, Woodland Elf Wine, 39.00
+000003, Mushrooms, Kroger's Mushrooms, 5.99
